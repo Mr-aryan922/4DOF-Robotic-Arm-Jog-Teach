@@ -1,31 +1,44 @@
-# 4DOF Robotic Arm – Jog & Teach
+# 4DOF Robotic Arm | Jog & Teach Control
 
-A four-degree-of-freedom (4DOF) robotic arm project with a Windows-based control interface for manual Jog operation and Teach functionality.
+A four-degree-of-freedom robotic arm project featuring a Windows-based interface for manual Jog control and Teach-and-Playback operation.
 
-## Project Overview
+---
 
-The project focuses on designing and controlling a 4DOF robotic arm. The Windows application provides a way to move the robot manually using Jog controls and use Teach functionality to record positions and play back taught movements.
+## Overview
 
-## Current Features
+This project brings together the mechanical design of a 4DOF robotic arm and a Windows control application. The interface is intended to let an operator move the robot manually, teach positions, and replay the recorded movements.
 
-- 4DOF robotic arm design.
-- Windows-based control interface.
-- Jog control for manual robot movement.
-- Teach functionality for recording robot positions.
-- Playback of recorded positions.
+## Current Capabilities
 
-## Project Status
+| Feature | Description |
+|---|---|
+| **4DOF arm** | Four-degree-of-freedom robotic arm design |
+| **Jog control** | Manually move the robot through the Windows interface |
+| **Teach** | Record selected robot positions |
+| **Playback** | Replay the taught positions |
 
-The current development focus is the Windows-based Jog and Teach control system. This repository will be updated with project documentation, design details, source code that is ready to share, and demonstration media as they are prepared.
+## How It Works
 
-## Future Development
+1. Connect and open the Windows control application.
+2. Use Jog controls to move the robot.
+3. Use Teach to record the required positions.
+4. Use Playback to replay the recorded movement.
 
-Additional hardware and software capabilities may be added as the project develops.
+## Project Gallery
 
-## Project Media
+Photos, interface screenshots, and demonstration videos will be added here as they are prepared.
 
-Photos and demonstration videos will be added here.
+## Development Status
 
-## Repository
+**Current focus:** Windows-based Jog and Teach functionality.
 
-[4DOF-Robotic-Arm-Jog-Teach](https://github.com/Mr-aryan922/4DOF-Robotic-Arm-Jog-Teach)
+This repository will be updated as the design, control software, and demonstrations are documented.
+
+## Future Improvements
+
+Further improvements to the robotic arm and its control system are planned. New capabilities will be documented here as they are implemented.
+
+---
+
+**Project:** 4DOF Robotic Arm – Mini Project  
+**Repository:** [4DOF-Robotic-Arm-Jog-Teach](https://github.com/Mr-aryan922/4DOF-Robotic-Arm-Jog-Teach)
