@@ -8,6 +8,16 @@ A four-degree-of-freedom robotic arm project featuring a Windows-based interface
 
 This project brings together the mechanical design of a 4DOF robotic arm and a Windows control application. The interface is intended to let an operator move the robot manually, teach positions, and replay the recorded movements.
 
+## Project Gallery
+
+### Physical Robotic Arm
+
+![Physical 4DOF robotic arm](<WhatsApp%20Image%202026-12-23%20at%201.57.42%20PM.jpeg>)
+
+### Windows Jog & Teach Interface
+
+![Windows Jog and Teach control interface](<Screenshot%202026-12-03%20100002.png>)
+
 ## Current Capabilities
 
 | Feature | Description |
@@ -23,10 +33,6 @@ This project brings together the mechanical design of a 4DOF robotic arm and a W
 2. Use Jog controls to move the robot.
 3. Use Teach to record the required positions.
 4. Use Playback to replay the recorded movement.
-
-## Project Gallery
-
-Photos, interface screenshots, and demonstration videos will be added here as they are prepared.
 
 ## Development Status
 
